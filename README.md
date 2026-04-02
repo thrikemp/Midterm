@@ -1,3 +1,4 @@
+
 # Thrik Dipmi Empic — Portfolio
 
 This is a Next.js 16 portfolio website for Thrik Dipmi Empic, built using the same structure as the `portfolio-tutorial-main` project.
@@ -37,3 +38,7 @@ Open [http://localhost:3000](http://localhost:3000) to view the site.
 | `/blog` | Blog listing |
 | `/blog/[slug]` | Individual blog post |
 | `/contact` | Contact form |
+=======
+# Midterm
+Midterm proj
+>>>>>>> c7e15f2dfe918583a309a831c8d623ef923e64e5
